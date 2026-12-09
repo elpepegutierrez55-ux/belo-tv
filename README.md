@@ -2,12 +2,14 @@
 
 Canales de televisión abierta en español, en vivo, para la app ZUPER TV.
 
-La lista general (`lista-espanol.m3u`, 1.372 canales) y la segunda
-lista (`lista-deportes-peliculas.m3u`, 111 enlaces verificados de
+La lista general (`lista-espanol-v2.m3u`, 1.372 canales) y la segunda
+lista (`lista-deportes-peliculas-v2.m3u`, 111 enlaces verificados de
 deportes, películas y documentales en español) se armaron con datos
 públicos de **iptv-org** — un proyecto abierto que solo indexa señales
 gratuitas y de acceso libre — y cada enlace fue verificado uno por uno
-antes de publicarse. No incluyen canales premium, no rompen DRM ni
+antes de publicarse. Los archivos llevan `-v2` en el nombre desde la
+versión 1.1.2 para que ZUPER descargue las listas nuevas en vez de
+reusar las guardadas con el enlace anterior. No incluyen canales premium, no rompen DRM ni
 bloqueos de pago y no alojan ningún video: cada canal se reproduce
 desde el servidor de su propio broadcaster. El 2026-12-09 se quitaron
 de todas las listas las entradas de marcas de TV de pago (ESPN, HBO,
