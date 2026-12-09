@@ -2,12 +2,14 @@
 
 Canales de televisión abierta en español, en vivo, para la app ZUPER TV.
 
-La lista (`lista-espanol.m3u`, 1.401 canales) se armó con datos públicos
-de **iptv-org** — un proyecto abierto que solo indexa señales gratuitas y
-de acceso libre — y cada enlace fue verificado uno por uno antes de
-publicarse. No incluye canales premium, no rompe DRM ni bloqueos de pago
-y no aloja ningún video: cada canal se reproduce desde el servidor de su
-propio broadcaster.
+La lista general (`lista-espanol.m3u`, 1.401 canales) y la segunda
+lista (`lista-deportes-peliculas.m3u`, 128 enlaces verificados de
+deportes, películas y documentales en español) se armaron con datos
+públicos de **iptv-org** — un proyecto abierto que solo indexa señales
+gratuitas y de acceso libre — y cada enlace fue verificado uno por uno
+antes de publicarse. No incluyen canales premium, no rompen DRM ni
+bloqueos de pago y no alojan ningún video: cada canal se reproduce
+desde el servidor de su propio broadcaster.
 
 ## Cómo instalarlo en ZUPER
 
@@ -25,18 +27,21 @@ propio broadcaster.
 La guía de programación (EPG) viene declarada en el plugin. Si un canal
 no muestra guía, sigue sonando igual: la guía es un extra, no el canal.
 
-## Cómo se actualiza la lista
+## Cómo se actualizan las listas
 
-La lista vive en este repositorio (`lista-espanol.m3u`). Para regenerarla:
+Las listas viven en este repositorio (`lista-espanol.m3u` y
+`lista-deportes-peliculas.m3u`). Para regenerarlas:
 
 1. En `~/workspace/tv-mundial/`, corre `reconstruir_listas.py` para
    rearmar las listas desde la lista mundial ya verificada, sin volver
    a comprobar enlaces; o `generar_lista.py` para verificar todo desde
    cero (tarda unos 20 minutos y guarda el avance si se interrumpe).
-2. Copia el nuevo `lista-espanol.m3u` a este repositorio, sin cambiarle
-   el nombre.
-3. ZUPER/Kino vuelve a descargar la lista sola (cada 24 horas, según
-   `refreshHours` del plugin).
+   La lista de deportes, películas y documentales se regenera con
+   `generar_lista_deportes.py`, que verifica solo esos canales.
+2. Copia los nuevos `.m3u` a este repositorio, sin cambiarles el
+   nombre.
+3. ZUPER/Kino vuelve a descargar las listas solo (cada 24 horas,
+   según `refreshHours` del plugin).
 
 ## Notas honestas
 
@@ -49,11 +54,22 @@ La lista vive en este repositorio (`lista-espanol.m3u`). Para regenerarla:
   eso ya va dentro de la lista como líneas `#EXTVLCOPT`.
 - Algunos canales pueden estar bloqueados por región (geo-bloqueo del
   broadcaster). Eso no se puede quitar desde el plugin.
+- La guía de programación cubre solo una parte de los canales (en la
+  lista general, unos 29 de 1.238 identificadores distintos). Los
+  canales sin guía igual suenan.
+- En los datos públicos no hay canales de lucha libre ni de MMA en
+  español: la segunda lista trae lo que sí existe en abierto
+  (deportes, películas y documentales), sin inventar nada.
 
 ## Archivos
 
 - `kino-plugin.json` — manifiesto del plugin (formato Kino).
-- `plugin.js` — el código: solo declara la lista; no hace llamadas de red.
-- `lista-espanol.m3u` — la lista de canales verificada.
+- `plugin.js` — el código: solo declara las listas; no hace llamadas
+  de red.
+- `lista-espanol.m3u` — la lista general de canales verificada.
+- `lista-deportes-peliculas.m3u` — deportes, películas y
+  documentales en español, verificados.
+- `lista-mundial.m3u` — la lista mundial verificada, para cargarla
+  aparte como lista M3U en ZUPER.
 - `sdk/` — el kit de pruebas de Kino, para validar el plugin con
   `node sdk/validate.mjs .` (no es parte del plugin en sí).

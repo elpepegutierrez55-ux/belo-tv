@@ -1,12 +1,15 @@
 // Belo TV: canales de televisión abierta en español.
 //
-// La lista M3U (lista-espanol.m3u) viene de datos públicos de iptv-org
-// (solo TV abierta, sin canales premium) y fue verificada enlace por enlace.
-// Este archivo no hace llamadas de red: Kino/ZUPER descarga la lista y la
-// guía directamente, desde los servidores declarados en el manifiesto.
+// Las listas M3U (lista-espanol.m3u y lista-deportes-peliculas.m3u)
+// vienen de datos públicos de iptv-org (solo TV abierta, sin canales
+// premium) y fueron verificadas enlace por enlace. Este archivo no hace
+// llamadas de red: Kino/ZUPER descarga las listas y la guía
+// directamente, desde los servidores declarados en el manifiesto.
 
 const PLAYLIST_URL =
   "https://raw.githubusercontent.com/elpepegutierrez55-ux/belo-tv/main/lista-espanol.m3u";
+const PLAYLIST_DEPORTES_URL =
+  "https://raw.githubusercontent.com/elpepegutierrez55-ux/belo-tv/main/lista-deportes-peliculas.m3u";
 const EPG_URL = "https://epg.kanya.io/us/guide.xml.gz";
 
 export async function home() {
@@ -30,6 +33,14 @@ export async function liveCategories() {
     {
       playlist: {
         url: PLAYLIST_URL,
+        format: "m3u",
+        epg: { url: EPG_URL, format: "xmltv" },
+        refreshHours: 24,
+      },
+    },
+    {
+      playlist: {
+        url: PLAYLIST_DEPORTES_URL,
         format: "m3u",
         epg: { url: EPG_URL, format: "xmltv" },
         refreshHours: 24,
