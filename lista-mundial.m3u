@@ -2723,27 +2723,6 @@ https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 https://dokagents.site/live/cinemaraton/mono.m3u8
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-logo="" group-title="Romania | Movies",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
-#EXTINF:-1 tvg-id="Cinemax2.cz" tvg-logo="" group-title="Czech Republic | Movies",Cinemax 2
-http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Cinemax2.cz" tvg-logo="" group-title="Czech Republic | Movies",Cinemax 2
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
-#EXTINF:-1 tvg-id="Cinemax.cz" tvg-logo="" group-title="Czech Republic | Movies",Cinemax
-http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Cinemax.cz" tvg-logo="" group-title="Czech Republic | Movies",Cinemax
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
-#EXTINF:-1 tvg-id="Cinemax.us" tvg-logo="" group-title="United States | Movies",Cinemax
-http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-logo="" group-title="Singapore | Movies",Cinemax Asia
-https://tinyurl.com/44efw2rx
-#EXTINF:-1 tvg-id="CinemaxClassics.us" tvg-logo="" group-title="United States | Movies",Cinemax Classics
-http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
-#EXTINF:-1 tvg-id="CinemaxHits.us" tvg-logo="" group-title="United States | Movies",Cinemax Hits
-http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us" tvg-logo="" group-title="United States | Movies",Cinemax Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
-#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us" tvg-logo="" group-title="United States | Movies",Cinemax Latin America
-https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr" tvg-logo="" group-title="France | Movies",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePride.us" tvg-logo="" group-title="United States | Lifestyle",CinePride
@@ -4300,34 +4279,6 @@ https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/p
 http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8
 #EXTINF:-1 tvg-id="EsperiaTV.it" tvg-logo="" group-title="Italy | General",Esperia TV
 https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="" group-title="United States | Sports",ESPN 2
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3.br" tvg-logo="" group-title="Brazil | Sports",ESPN 3
-http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-logo="" group-title="United States | Sports",ESPN 3 Latin America
-http://38.250.174.39:8199/play/a01l/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-logo="" group-title="Brazil | Sports",ESPN 4
-http://181.78.197.59:8000/play/a07n/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-logo="" group-title="United States | Sports",ESPN 4 Latin America
-http://38.250.174.39:8199/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-logo="" group-title="United States | Sports",ESPN 5 Latin America
-http://181.78.12.119:16123/play/ch19/index.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-logo="" group-title="United States | Sports",ESPN 6 Latin America
-http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 tvg-id="ESPN8TheOcho.us" tvg-logo="" group-title="United States | Sports",ESPN8: The Ocho
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="" group-title="Brazil | Sports",ESPN
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="" group-title="United States | Sports",ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="" group-title="United States | Sports",ESPN
-http://212.5.144.156:8080/espn/index.m3u8
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-logo="" group-title="United States | Sports",ESPN Latin America
-http://181.78.211.244:8005/play/a08q/index.m3u8
-#EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="" group-title="Argentina | Sports",ESPN Premium
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-#EXTINF:-1 tvg-id="ESPNU.us" tvg-logo="" group-title="United States | Sports",ESPNU
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-id="EspoirTV.cd" tvg-logo="" group-title="Democratic Republic of the Congo | General",Espoir TV
 https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
 #EXTINF:-1 tvg-id="Esport3.es" tvg-logo="" group-title="Spain | Public",Esport3
@@ -4857,10 +4808,6 @@ https://p14.usnlive.com/stream/foxnews.m3u8
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 #EXTINF:-1 tvg-id="FoxSoul.us" tvg-logo="" group-title="United States | Culture",Fox Soul
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FoxSports1.us" tvg-logo="" group-title="United States | Sports",Fox Sports 1
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-logo="" group-title="Australia | Sports",Fox Sports News
-https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us" tvg-logo="" group-title="United States | Weather",Fox Weather
 https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us" tvg-logo="" group-title="United States | Weather",Fox Weather
@@ -5384,56 +5331,6 @@ https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist
 https://blueantmediacanada-haunttv-samsungca.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HBCUGOSports.us" tvg-logo="" group-title="United States | Sports",HBCU-GO Sports
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO2.cz" tvg-logo="" group-title="Czech Republic | Movies",HBO 2
-http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO2.pl" tvg-logo="" group-title="Poland | Movies",HBO 2
-http://185.227.34.179:8080/hbo-2-hd/index.m3u8
-#EXTINF:-1 tvg-id="HBO2.ro" tvg-logo="" group-title="Romania | Movies",HBO 2
-https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
-#EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-logo="" group-title="United States | Movies",HBO 2 Latin America
-http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-logo="" group-title="United States | Movies",HBO 2 Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
-#EXTINF:-1 tvg-id="HBO3.cz" tvg-logo="" group-title="Czech Republic | Movies",HBO 3
-http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO3.pl" tvg-logo="" group-title="Poland",HBO 3
-http://185.227.34.179:8080/hbo-3-hd/index.m3u8
-#EXTINF:-1 tvg-id="HBO3.ro" tvg-logo="" group-title="Romania",HBO 3
-https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
-#EXTINF:-1 tvg-id="HBO.cz" tvg-logo="" group-title="Czech Republic | Movies",HBO
-http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO.ro" tvg-logo="" group-title="Romania | Movies",HBO
-https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
-#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-logo="" group-title="Singapore | Movies",HBO Asia
-https://tinyurl.com/yn3d3rmd
-#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-logo="" group-title="United States | Family",HBO Family Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
-#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-logo="" group-title="United States | Family",HBO Family Latin America
-http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="HBOLatinAmerica.us" tvg-logo="" group-title="United States",HBO Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
-#EXTINF:-1 tvg-id="HBOLatinAmerica.us" tvg-logo="" group-title="United States",HBO Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-logo="" group-title="United States",HBO+ Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
-#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us" tvg-logo="" group-title="United States | Comedy",HBO Pop Latin America
-http://15.204.246.24:8080/HBOPOPHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us" tvg-logo="" group-title="United States | Comedy",HBO Pop Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-logo="" group-title="United States",HBO Signature Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-logo="" group-title="United States | Movies",HBO Xtreme Latin America
-http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-logo="" group-title="United States | Movies",HBO Xtreme Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 tvg-id="HBTV.us" tvg-logo="" group-title="United States | General",HBTV
 https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us" tvg-logo="" group-title="United States | Education",HCTV Educational Access Channel
@@ -7952,8 +7849,6 @@ https://amg00353-amg00353c32-samsung-nz-3588.playouts.now.amagi.tv/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="MoviesThriller.sa" tvg-logo="" group-title="Saudi Arabia | Movies",Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-id="MovistarDeportes.pe" tvg-logo="" group-title="Peru | Sports",Movistar Deportes
-http://186.33.57.100:8000/play/a2m7/index.m3u8
 #EXTINF:-1 tvg-id="Moymir.ru" tvg-logo="" group-title="Russia | Shop",Moy mir
 https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 tvg-id="Moziklub.hu" tvg-logo="" group-title="Hungary | Entertainment",Moziklub
@@ -9434,10 +9329,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-panorama-fm/ea22f3856a1b772f7
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
 #EXTINF:-1 tvg-id="ParaisoTV.pr" tvg-logo="" group-title="Puerto Rico | Religious",Paraiso TV
 https://stream.eleden.com/livewtpm/ngrp:livewtpm_all/playlist.m3u8
-#EXTINF:-1 tvg-id="ParamountNetwork.nl" tvg-logo="" group-title="Netherlands | Series",Paramount Network
-http://195.184.91.188:8080/play/14/index.m3u8
-#EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-logo="" group-title="United States | Series",Paramount Network
-http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ParasGold.in" tvg-logo="" group-title="India | Religious",Paras Gold
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/167/master.m3u8
@@ -11635,8 +11526,6 @@ https://live.shoppingntmall.com/live/10011.m3u8
 https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
 #EXTINF:-1 tvg-id="ShowPlusTV.az" tvg-logo="" group-title="Azerbaijan | Entertainment",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1 tvg-id="ShowtimeFamilyZone.us" tvg-logo="" group-title="United States | Family",Showtime Family Zone
-http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="ShowTurk.tr" tvg-logo="" group-title="Turkiye",Show Turk
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
 #EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="" group-title="Turkiye",Show TV
@@ -11745,10 +11634,6 @@ https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 #EXTINF:-1 tvg-id="SkyRacing1.au" tvg-logo="" group-title="Australia | Sports",Sky Racing 1
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-#EXTINF:-1 tvg-id="SkyShowtime1.ro" tvg-logo="" group-title="Romania | Movies",SkyShowtime 1
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1 tvg-id="SkyShowtime2.ro" tvg-logo="" group-title="Romania | Movies",SkyShowtime 2
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
 #EXTINF:-1 tvg-id="SL1.ir" tvg-logo="" group-title="Iran | Movies",SL 1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SL2.ir" tvg-logo="" group-title="Iran | Movies",SL 2
@@ -13269,18 +13154,6 @@ https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
 https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
 #EXTINF:-1 tvg-id="TNPNews.in" tvg-logo="" group-title="India | News",TNP News
 https://stream.ottlive.co.in/tnpnews/index.m3u8
-#EXTINF:-1 tvg-id="TNT.us" tvg-logo="" group-title="United States | General",TNT
-http://212.5.144.156/tnt/index.m3u8
-#EXTINF:-1 tvg-id="TNT.us" tvg-logo="" group-title="United States | General",TNT
-https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-logo="" group-title="United States",TNT Latin America
-http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1 tvg-id="TNTNovelas.us" tvg-logo="" group-title="United States | Series",TNT Novelas
-http://181.78.79.131:8000/play/a0na
-#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-logo="" group-title="United States | Series",TNT Series Latin America
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="" group-title="Chile | Sports",TNT Sports Premium
-http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-id="TNVPlanet.ru" tvg-logo="" group-title="Russia",TNV-Planet
 https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TNVTatarstan.ru" tvg-logo="" group-title="Russia",TNV-Tatarstan
@@ -15299,8 +15172,6 @@ https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
 https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8
 #EXTINF:-1 tvg-id="WineWatchesWhiskey.us" tvg-logo="" group-title="United States",Wine Watches & Whiskey
 https://www-on-freecast.b-cdn.net/WWW-on-Freecast/index.m3u8
-#EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-logo="" group-title="Colombia | Sports",Win+ Futbol
-http://190.61.42.218:9000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co" tvg-logo="" group-title="Colombia | Sports",Win Sports
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co" tvg-logo="" group-title="Colombia | Sports",Win Sports
